@@ -2,7 +2,7 @@
 #    uv pip compile pyproject.toml -o requirements.txt
 aiohappyeyeballs==2.4.6
     # via aiohttp
-aiohttp==3.11.12
+aiohttp==3.12.14
     # via
     #   datasets
     #   fsspec
@@ -61,7 +61,7 @@ fsspec==2025.2.0
     #   huggingface-hub
 graphviz==0.20.3
     # via verdict (pyproject.toml)
-h11==0.14.0
+h11==0.16.0
     # via httpcore
 httpcore==1.0.7
     # via httpx
@@ -99,7 +99,7 @@ jsonschema-specifications==2024.10.1
     # via jsonschema
 krippendorff==0.8.1
     # via verdict (pyproject.toml)
-litellm==1.61.9
+litellm==1.61.15
     # via verdict (pyproject.toml)
 loguru==0.7.3
     # via verdict (pyproject.toml)
@@ -172,7 +172,7 @@ referencing==0.36.2
     #   jsonschema-specifications
 regex==2024.11.6
     # via tiktoken
-requests==2.32.3
+requests==2.32.4
     # via
     #   datasets
     #   huggingface-hub
@@ -235,7 +235,7 @@ typing-extensions==4.12.2
     #   typer
 tzdata==2025.1
     # via pandas
-urllib3==2.3.0
+urllib3==2.6.0
     # via
     #   requests
     #   responses
